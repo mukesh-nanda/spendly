@@ -528,3 +528,99 @@ a { color: inherit; text-decoration: none; }
     .nav-links a:not(.nav-cta) { display: none; }
     .hero { padding: 3rem 1rem 2rem; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Legal pages (Terms, Privacy)                                        */
+/* ------------------------------------------------------------------ */
+
+.legal-section {
+    min-height: calc(100vh - 60px - 100px);
+    padding: 4rem 2rem;
+    background: var(--paper);
+}
+
+.legal-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.legal-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.legal-meta {
+    font-size: 0.875rem;
+    color: var(--ink-muted);
+    margin-bottom: 3rem;
+}
+
+.legal-article {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.legal-article:last-of-type {
+    border-bottom: none;
+    margin-bottom: 2rem;
+    padding-bottom: 0;
+}
+
+.legal-article h2 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+}
+
+.legal-article p {
+    color: var(--ink-soft);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.legal-article p:last-child {
+    margin-bottom: 0;
+}
+
+.legal-article ul {
+    margin: 1rem 0 1rem 1.5rem;
+    color: var(--ink-soft);
+    line-height: 1.8;
+}
+
+.legal-article li {
+    margin-bottom: 0.5rem;
+}
+
+.legal-article a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.legal-article a:hover {
+    color: var(--ink);
+}
+
+.legal-back {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.legal-back .btn-ghost {
+    padding: 0.7rem 1.75rem;
+}
+
+@media (max-width: 600px) {
+    .legal-section { padding: 3rem 1rem; }
+    .legal-meta { margin-bottom: 2rem; }
+    .legal-article { margin-bottom: 2rem; padding-bottom: 2rem; }
+    .legal-article h2 { font-size: 1.15rem; }
+}
